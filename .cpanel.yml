@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/gotrekkingsentul/public_html/
+    - /bin/rsync -av --exclude='.git' --exclude='.cpanel.yml' --exclude='wp-config.php' --exclude='wp-content/uploads/' ./ $DEPLOYPATH
