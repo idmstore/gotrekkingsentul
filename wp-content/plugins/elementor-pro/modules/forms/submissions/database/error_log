@@ -1,0 +1,16 @@
+[19-Apr-2026 09:53:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Core\Base\Base_Object" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/forms/submissions/database/migration.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/forms/submissions/database/migration.php on line 7
+[19-Apr-2026 09:53:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Core\Base\Base_Object" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/forms/submissions/database/query.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/forms/submissions/database/query.php on line 11
+[09-May-2026 08:23:11 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Core\Base\Base_Object" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/forms/submissions/database/migration.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/forms/submissions/database/migration.php on line 7
+[09-May-2026 08:23:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Core\Base\Base_Object" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/forms/submissions/database/query.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/forms/submissions/database/query.php on line 11

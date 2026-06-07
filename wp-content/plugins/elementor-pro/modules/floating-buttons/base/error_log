@@ -1,0 +1,16 @@
+[19-Apr-2026 09:17:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Modules\FloatingButtons\Base\Widget_Contact_Button_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/floating-buttons/base/widget-contact-button-base-pro.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/floating-buttons/base/widget-contact-button-base-pro.php on line 8
+[19-Apr-2026 09:18:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Modules\FloatingButtons\Base\Widget_Floating_Bars_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/floating-buttons/base/widget-floating-bars-base-pro.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/floating-buttons/base/widget-floating-bars-base-pro.php on line 8
+[09-May-2026 07:49:43 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Modules\FloatingButtons\Base\Widget_Contact_Button_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/floating-buttons/base/widget-contact-button-base-pro.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/floating-buttons/base/widget-contact-button-base-pro.php on line 8
+[09-May-2026 07:49:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Modules\FloatingButtons\Base\Widget_Floating_Bars_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/floating-buttons/base/widget-floating-bars-base-pro.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/floating-buttons/base/widget-floating-bars-base-pro.php on line 8

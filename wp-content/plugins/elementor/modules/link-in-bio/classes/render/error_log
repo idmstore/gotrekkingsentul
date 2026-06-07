@@ -1,0 +1,10 @@
+[19-Apr-2026 08:06:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Modules\LinkInBio\Classes\Render\Render_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/modules/link-in-bio/classes/render/core-render.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/modules/link-in-bio/classes/render/core-render.php on line 12
+[19-Apr-2026 08:06:47 Asia/Jakarta] PHP Fatal error:  Trait "Elementor\Core\Base\Traits\Shared_Widget_Controls_Trait" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/modules/link-in-bio/classes/render/render-base.php on line 18
+[09-May-2026 07:10:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Modules\LinkInBio\Classes\Render\Render_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/modules/link-in-bio/classes/render/core-render.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/modules/link-in-bio/classes/render/core-render.php on line 12
+[09-May-2026 07:10:12 Asia/Jakarta] PHP Fatal error:  Trait "Elementor\Core\Base\Traits\Shared_Widget_Controls_Trait" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/modules/link-in-bio/classes/render/render-base.php on line 18

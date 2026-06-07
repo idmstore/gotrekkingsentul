@@ -1,0 +1,24 @@
+[18-Apr-2026 11:23:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_ChaCha20_Ctx" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core32/ChaCha20/IetfCtx.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core32/ChaCha20/IetfCtx.php on line 10
+[18-Apr-2026 11:23:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Util" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core32/ChaCha20/Ctx.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core32/ChaCha20/Ctx.php on line 10
+[18-Apr-2026 11:24:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_ChaCha20_Ctx" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core32/ChaCha20/IetfCtx.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core32/ChaCha20/IetfCtx.php on line 10
+[18-Apr-2026 11:24:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Util" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core32/ChaCha20/Ctx.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core32/ChaCha20/Ctx.php on line 10
+[04-Jun-2026 02:04:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_Util" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core32/ChaCha20/Ctx.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core32/ChaCha20/Ctx.php on line 10
+[04-Jun-2026 02:04:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core32_ChaCha20_Ctx" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core32/ChaCha20/IetfCtx.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core32/ChaCha20/IetfCtx.php on line 10

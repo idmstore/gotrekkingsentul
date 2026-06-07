@@ -1,0 +1,48 @@
+[18-Apr-2026 11:23:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/gotrekkingsentul/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[18-Apr-2026 11:23:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/gotrekkingsentul/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[18-Apr-2026 11:23:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/gotrekkingsentul/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[18-Apr-2026 11:23:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/gotrekkingsentul/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[18-Apr-2026 11:23:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/gotrekkingsentul/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[18-Apr-2026 11:23:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/gotrekkingsentul/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[18-Apr-2026 11:23:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/gotrekkingsentul/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17
+[18-Apr-2026 11:23:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/gotrekkingsentul/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[04-Jun-2026 02:04:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/gotrekkingsentul/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/rest-api/fields/class-wp-rest-post-meta-fields.php on line 17
+[04-Jun-2026 02:04:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/gotrekkingsentul/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/rest-api/fields/class-wp-rest-comment-meta-fields.php on line 17
+[04-Jun-2026 02:04:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/gotrekkingsentul/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/rest-api/fields/class-wp-rest-term-meta-fields.php on line 17
+[04-Jun-2026 02:04:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_REST_Meta_Fields" not found in /home/gotrekkingsentul/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17

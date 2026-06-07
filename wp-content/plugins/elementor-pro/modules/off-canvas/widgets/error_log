@@ -1,0 +1,8 @@
+[19-Apr-2026 09:44:54 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Modules\NestedElements\Base\Widget_Nested_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/off-canvas/widgets/off-canvas.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/off-canvas/widgets/off-canvas.php on line 14
+[09-May-2026 08:18:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Modules\NestedElements\Base\Widget_Nested_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/off-canvas/widgets/off-canvas.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/off-canvas/widgets/off-canvas.php on line 14

@@ -1,0 +1,195 @@
+[18-Apr-2026 11:23:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Curve25519_H" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Curve25519.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Curve25519.php on line 16
+[18-Apr-2026 11:23:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/AES.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/AES.php on line 14
+[18-Apr-2026 11:23:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_ChaCha20" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/HChaCha20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/HChaCha20.php on line 10
+[18-Apr-2026 11:23:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/ChaCha20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/ChaCha20.php on line 10
+[18-Apr-2026 11:23:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_AES" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/AEGIS256.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/AEGIS256.php on line 10
+[18-Apr-2026 11:23:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/SipHash.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/SipHash.php on line 12
+[18-Apr-2026 11:23:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_HChaCha20" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/XChaCha20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/XChaCha20.php on line 10
+[18-Apr-2026 11:23:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Ed25519" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Ristretto255.php on line 6
+[18-Apr-2026 11:23:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Salsa20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Salsa20.php on line 10
+[18-Apr-2026 11:23:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Salsa20" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/HSalsa20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/HSalsa20.php on line 10
+[18-Apr-2026 11:23:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_AES" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/AEGIS128L.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/AEGIS128L.php on line 10
+[18-Apr-2026 11:23:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Poly1305.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Poly1305.php on line 10
+[18-Apr-2026 11:23:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_HSalsa20" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/XSalsa20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/XSalsa20.php on line 10
+[18-Apr-2026 11:23:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/BLAKE2b.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/BLAKE2b.php on line 12
+[18-Apr-2026 11:23:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Curve25519" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/X25519.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/X25519.php on line 10
+[18-Apr-2026 11:23:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Curve25519_H" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Curve25519.php:16
+Stack trace:
+#0 /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Ed25519.php(7): require_once()
+#1 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Curve25519.php on line 16
+[18-Apr-2026 11:24:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Curve25519_H" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Curve25519.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Curve25519.php on line 16
+[18-Apr-2026 11:24:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/AES.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/AES.php on line 14
+[18-Apr-2026 11:24:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_ChaCha20" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/HChaCha20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/HChaCha20.php on line 10
+[18-Apr-2026 11:24:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/ChaCha20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/ChaCha20.php on line 10
+[18-Apr-2026 11:24:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_AES" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/AEGIS256.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/AEGIS256.php on line 10
+[18-Apr-2026 11:24:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/SipHash.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/SipHash.php on line 12
+[18-Apr-2026 11:24:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_HChaCha20" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/XChaCha20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/XChaCha20.php on line 10
+[18-Apr-2026 11:24:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Ed25519" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Ristretto255.php on line 6
+[18-Apr-2026 11:24:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Salsa20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Salsa20.php on line 10
+[18-Apr-2026 11:24:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Salsa20" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/HSalsa20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/HSalsa20.php on line 10
+[18-Apr-2026 11:24:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_AES" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/AEGIS128L.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/AEGIS128L.php on line 10
+[18-Apr-2026 11:24:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Poly1305.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Poly1305.php on line 10
+[18-Apr-2026 11:24:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_HSalsa20" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/XSalsa20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/XSalsa20.php on line 10
+[18-Apr-2026 11:24:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/BLAKE2b.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/BLAKE2b.php on line 12
+[18-Apr-2026 11:24:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Curve25519" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/X25519.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/X25519.php on line 10
+[18-Apr-2026 11:24:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Curve25519_H" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Curve25519.php:16
+Stack trace:
+#0 /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Ed25519.php(7): require_once()
+#1 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Curve25519.php on line 16
+[04-Jun-2026 02:04:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Poly1305.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Poly1305.php on line 10
+[04-Jun-2026 02:04:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Curve25519" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/X25519.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/X25519.php on line 10
+[04-Jun-2026 02:04:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_HChaCha20" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/XChaCha20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/XChaCha20.php on line 10
+[04-Jun-2026 02:04:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/AES.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/AES.php on line 14
+[04-Jun-2026 02:04:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_AES" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/AEGIS128L.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/AEGIS128L.php on line 10
+[04-Jun-2026 02:04:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/SipHash.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/SipHash.php on line 12
+[04-Jun-2026 02:04:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_AES" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/AEGIS256.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/AEGIS256.php on line 10
+[04-Jun-2026 02:04:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Curve25519_H" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Curve25519.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Curve25519.php on line 16
+[04-Jun-2026 02:04:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_HSalsa20" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/XSalsa20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/XSalsa20.php on line 10
+[04-Jun-2026 02:04:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Curve25519_H" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Curve25519.php:16
+Stack trace:
+#0 /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Ed25519.php(7): require_once()
+#1 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Curve25519.php on line 16
+[04-Jun-2026 02:04:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/BLAKE2b.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/BLAKE2b.php on line 12
+[04-Jun-2026 02:04:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Ed25519" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Ristretto255.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Ristretto255.php on line 6
+[04-Jun-2026 02:04:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/ChaCha20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/ChaCha20.php on line 10
+[04-Jun-2026 02:04:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_ChaCha20" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/HChaCha20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/HChaCha20.php on line 10
+[04-Jun-2026 02:04:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Util" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Salsa20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/Salsa20.php on line 10
+[04-Jun-2026 02:04:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ParagonIE_Sodium_Core_Salsa20" not found in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/HSalsa20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sodium_compat/src/Core/HSalsa20.php on line 10

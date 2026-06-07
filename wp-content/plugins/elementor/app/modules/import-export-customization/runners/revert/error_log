@@ -1,0 +1,56 @@
+[19-Apr-2026 10:18:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\App\Modules\ImportExportCustomization\Runners\Revert\Revert_Runner_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/taxonomies.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/taxonomies.php on line 5
+[19-Apr-2026 10:18:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\App\Modules\ImportExportCustomization\Runners\Revert\Revert_Runner_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/templates.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/templates.php on line 9
+[19-Apr-2026 10:20:08 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\App\Modules\ImportExportCustomization\Runners\Revert\Revert_Runner_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/site-settings.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/site-settings.php on line 8
+[19-Apr-2026 10:21:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "Elementor\App\Modules\ImportExportCustomization\Runners\Runner_Interface" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/revert-runner-base.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/revert-runner-base.php on line 7
+[19-Apr-2026 10:28:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\App\Modules\ImportExportCustomization\Runners\Revert\Revert_Runner_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/elementor-content.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/elementor-content.php on line 8
+[19-Apr-2026 10:32:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\App\Modules\ImportExportCustomization\Runners\Revert\Revert_Runner_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/plugins.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/plugins.php on line 5
+[19-Apr-2026 10:40:07 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\App\Modules\ImportExportCustomization\Runners\Revert\Revert_Runner_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/wp-content.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/wp-content.php on line 7
+[09-May-2026 09:09:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\App\Modules\ImportExportCustomization\Runners\Revert\Revert_Runner_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/taxonomies.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/taxonomies.php on line 5
+[09-May-2026 09:09:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\App\Modules\ImportExportCustomization\Runners\Revert\Revert_Runner_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/templates.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/templates.php on line 9
+[09-May-2026 09:11:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\App\Modules\ImportExportCustomization\Runners\Revert\Revert_Runner_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/site-settings.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/site-settings.php on line 8
+[09-May-2026 09:12:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "Elementor\App\Modules\ImportExportCustomization\Runners\Runner_Interface" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/revert-runner-base.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/revert-runner-base.php on line 7
+[09-May-2026 09:20:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\App\Modules\ImportExportCustomization\Runners\Revert\Revert_Runner_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/elementor-content.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/elementor-content.php on line 8
+[09-May-2026 09:24:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\App\Modules\ImportExportCustomization\Runners\Revert\Revert_Runner_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/plugins.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/plugins.php on line 5
+[09-May-2026 09:34:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\App\Modules\ImportExportCustomization\Runners\Revert\Revert_Runner_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/wp-content.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/revert/wp-content.php on line 7

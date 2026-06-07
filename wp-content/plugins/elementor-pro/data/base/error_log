@@ -1,0 +1,8 @@
+[19-Apr-2026 09:55:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Data\Base\Controller" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/data/base/controller.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/data/base/controller.php on line 6
+[09-May-2026 08:44:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Data\Base\Controller" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/data/base/controller.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/data/base/controller.php on line 6

@@ -1,0 +1,8 @@
+[19-Apr-2026 09:33:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Modules\LinkInBio\Base\Widget_Link_In_Bio_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/link-in-bio/base/widget-link-in-bio-base-pro.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/link-in-bio/base/widget-link-in-bio-base-pro.php on line 7
+[09-May-2026 08:07:15 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Modules\LinkInBio\Base\Widget_Link_In_Bio_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/link-in-bio/base/widget-link-in-bio-base-pro.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/link-in-bio/base/widget-link-in-bio-base-pro.php on line 7

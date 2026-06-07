@@ -1,0 +1,36 @@
+[18-Apr-2026 11:25:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_Sitemaps_Provider" not found in /home/gotrekkingsentul/public_html/wp-includes/sitemaps/providers/class-wp-sitemaps-taxonomies.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sitemaps/providers/class-wp-sitemaps-taxonomies.php on line 17
+[18-Apr-2026 11:25:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_Sitemaps_Provider" not found in /home/gotrekkingsentul/public_html/wp-includes/sitemaps/providers/class-wp-sitemaps-users.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sitemaps/providers/class-wp-sitemaps-users.php on line 17
+[18-Apr-2026 11:25:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_Sitemaps_Provider" not found in /home/gotrekkingsentul/public_html/wp-includes/sitemaps/providers/class-wp-sitemaps-posts.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sitemaps/providers/class-wp-sitemaps-posts.php on line 17
+[18-Apr-2026 11:25:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_Sitemaps_Provider" not found in /home/gotrekkingsentul/public_html/wp-includes/sitemaps/providers/class-wp-sitemaps-taxonomies.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sitemaps/providers/class-wp-sitemaps-taxonomies.php on line 17
+[18-Apr-2026 11:25:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_Sitemaps_Provider" not found in /home/gotrekkingsentul/public_html/wp-includes/sitemaps/providers/class-wp-sitemaps-users.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sitemaps/providers/class-wp-sitemaps-users.php on line 17
+[18-Apr-2026 11:25:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_Sitemaps_Provider" not found in /home/gotrekkingsentul/public_html/wp-includes/sitemaps/providers/class-wp-sitemaps-posts.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sitemaps/providers/class-wp-sitemaps-posts.php on line 17
+[04-Jun-2026 02:05:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_Sitemaps_Provider" not found in /home/gotrekkingsentul/public_html/wp-includes/sitemaps/providers/class-wp-sitemaps-posts.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sitemaps/providers/class-wp-sitemaps-posts.php on line 17
+[04-Jun-2026 02:05:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_Sitemaps_Provider" not found in /home/gotrekkingsentul/public_html/wp-includes/sitemaps/providers/class-wp-sitemaps-users.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sitemaps/providers/class-wp-sitemaps-users.php on line 17
+[04-Jun-2026 02:05:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_Sitemaps_Provider" not found in /home/gotrekkingsentul/public_html/wp-includes/sitemaps/providers/class-wp-sitemaps-taxonomies.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/sitemaps/providers/class-wp-sitemaps-taxonomies.php on line 17

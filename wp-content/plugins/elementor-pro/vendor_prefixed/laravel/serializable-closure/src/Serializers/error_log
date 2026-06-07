@@ -1,0 +1,16 @@
+[19-Apr-2026 09:46:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\Laravel\SerializableClosure\Contracts\Serializable" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/laravel/serializable-closure/src/Serializers/Native.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/laravel/serializable-closure/src/Serializers/Native.php on line 16
+[19-Apr-2026 09:46:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\Laravel\SerializableClosure\Contracts\Serializable" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/laravel/serializable-closure/src/Serializers/Signed.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/laravel/serializable-closure/src/Serializers/Signed.php on line 8
+[09-May-2026 08:20:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\Laravel\SerializableClosure\Contracts\Serializable" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/laravel/serializable-closure/src/Serializers/Native.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/laravel/serializable-closure/src/Serializers/Native.php on line 16
+[09-May-2026 08:20:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\Laravel\SerializableClosure\Contracts\Serializable" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/laravel/serializable-closure/src/Serializers/Signed.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/laravel/serializable-closure/src/Serializers/Signed.php on line 8

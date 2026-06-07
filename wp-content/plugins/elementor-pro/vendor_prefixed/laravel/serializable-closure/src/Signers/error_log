@@ -1,0 +1,8 @@
+[19-Apr-2026 09:46:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\Laravel\SerializableClosure\Contracts\Signer" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/laravel/serializable-closure/src/Signers/Hmac.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/laravel/serializable-closure/src/Signers/Hmac.php on line 6
+[09-May-2026 08:20:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\Laravel\SerializableClosure\Contracts\Signer" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/laravel/serializable-closure/src/Signers/Hmac.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/laravel/serializable-closure/src/Signers/Hmac.php on line 6

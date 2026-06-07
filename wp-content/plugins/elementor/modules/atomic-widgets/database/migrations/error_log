@@ -1,0 +1,8 @@
+[19-Apr-2026 07:53:54 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Core\Database\Base_Migration" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/modules/atomic-widgets/database/migrations/add-capabilities.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/modules/atomic-widgets/database/migrations/add-capabilities.php on line 7
+[09-May-2026 06:56:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Core\Database\Base_Migration" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/modules/atomic-widgets/database/migrations/add-capabilities.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/modules/atomic-widgets/database/migrations/add-capabilities.php on line 7

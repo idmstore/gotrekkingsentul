@@ -1,0 +1,40 @@
+[19-Apr-2026 09:58:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/AssociativeArrayResolver.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/AssociativeArrayResolver.php on line 15
+[19-Apr-2026 09:59:34 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/NumericArrayResolver.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/NumericArrayResolver.php on line 17
+[19-Apr-2026 09:59:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/DefaultValueResolver.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/DefaultValueResolver.php on line 11
+[19-Apr-2026 10:03:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/TypeHintResolver.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/TypeHintResolver.php on line 13
+[19-Apr-2026 10:03:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/ResolverChain.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/ResolverChain.php on line 12
+[09-May-2026 08:46:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/AssociativeArrayResolver.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/AssociativeArrayResolver.php on line 15
+[09-May-2026 08:47:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/DefaultValueResolver.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/DefaultValueResolver.php on line 11
+[09-May-2026 08:47:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/NumericArrayResolver.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/NumericArrayResolver.php on line 17
+[09-May-2026 08:51:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/TypeHintResolver.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/TypeHintResolver.php on line 13
+[09-May-2026 08:51:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/ResolverChain.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/ResolverChain.php on line 12

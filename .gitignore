@@ -1,0 +1,39 @@
+# Local WordPress configuration and secrets
+wp-config.php
+.env
+.env.*
+
+# Logs and backups
+*.log
+error_log
+**/error_log
+*.sql
+*.sql.gz
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+sap-logs/
+
+# Runtime/cache/generated files
+wp-content/cache/
+wp-content/upgrade/
+wp-content/upgrade-temp-backup/
+wp-content/w3tc-config/
+wp-content/uploads/
+wp-content/blogs.dir/
+wp-content/ai1wm-backups/
+wp-content/backup*/
+wp-content/backups/
+wp-content/wp-cache-config.php
+wp-content/advanced-cache.php
+wp-content/object-cache.php
+wp-content/temp-write-test-*
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/

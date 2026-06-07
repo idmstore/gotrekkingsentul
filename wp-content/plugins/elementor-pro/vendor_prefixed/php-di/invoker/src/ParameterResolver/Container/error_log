@@ -1,0 +1,16 @@
+[19-Apr-2026 10:04:03 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/Container/TypeHintContainerResolver.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/Container/TypeHintContainerResolver.php on line 13
+[19-Apr-2026 11:23:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/Container/ParameterNameContainerResolver.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/Container/ParameterNameContainerResolver.php on line 12
+[09-May-2026 08:52:02 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/Container/TypeHintContainerResolver.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/Container/TypeHintContainerResolver.php on line 13
+[09-May-2026 10:21:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/Container/ParameterNameContainerResolver.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/ParameterResolver/Container/ParameterNameContainerResolver.php on line 12

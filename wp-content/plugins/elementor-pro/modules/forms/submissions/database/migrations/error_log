@@ -1,0 +1,16 @@
+[19-Apr-2026 09:53:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ElementorPro\Modules\Forms\Submissions\Database\Migrations\Base_Migration" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/forms/submissions/database/migrations/referer-extra.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/forms/submissions/database/migrations/referer-extra.php on line 4
+[19-Apr-2026 09:54:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ElementorPro\Modules\Forms\Submissions\Database\Migrations\Base_Migration" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/forms/submissions/database/migrations/initial.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/forms/submissions/database/migrations/initial.php on line 4
+[09-May-2026 08:24:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ElementorPro\Modules\Forms\Submissions\Database\Migrations\Base_Migration" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/forms/submissions/database/migrations/referer-extra.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/forms/submissions/database/migrations/referer-extra.php on line 4
+[09-May-2026 08:26:34 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ElementorPro\Modules\Forms\Submissions\Database\Migrations\Base_Migration" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/forms/submissions/database/migrations/initial.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/forms/submissions/database/migrations/initial.php on line 4

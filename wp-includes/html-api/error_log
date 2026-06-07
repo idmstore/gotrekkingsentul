@@ -1,0 +1,24 @@
+[18-Apr-2026 11:23:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/gotrekkingsentul/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[18-Apr-2026 11:23:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/gotrekkingsentul/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[18-Apr-2026 11:23:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/gotrekkingsentul/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[18-Apr-2026 11:23:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/gotrekkingsentul/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143
+[04-Jun-2026 02:05:07 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_Token_Map" not found in /home/gotrekkingsentul/public_html/wp-includes/html-api/html5-named-character-references.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/html-api/html5-named-character-references.php on line 38
+[04-Jun-2026 02:05:07 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/gotrekkingsentul/public_html/wp-includes/html-api/class-wp-html-processor.php:143
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/html-api/class-wp-html-processor.php on line 143

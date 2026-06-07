@@ -1,0 +1,24 @@
+[18-Apr-2026 11:23:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Transport" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Transport/Curl.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Transport/Curl.php on line 25
+[18-Apr-2026 11:23:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Transport" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Transport/Fsockopen.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Transport/Fsockopen.php on line 25
+[18-Apr-2026 11:23:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Transport" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Transport/Curl.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Transport/Curl.php on line 25
+[18-Apr-2026 11:23:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Transport" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Transport/Fsockopen.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Transport/Fsockopen.php on line 25
+[04-Jun-2026 02:04:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Transport" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Transport/Curl.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Transport/Curl.php on line 25
+[04-Jun-2026 02:04:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Transport" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Transport/Fsockopen.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Transport/Fsockopen.php on line 25

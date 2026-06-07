@@ -1,0 +1,48 @@
+[18-Apr-2026 11:25:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Item.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Item.php on line 17
+[18-Apr-2026 11:25:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Response" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/File.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/File.php on line 21
+[18-Apr-2026 11:25:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Locator.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Locator.php on line 26
+[18-Apr-2026 11:25:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Source.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Source.php on line 17
+[18-Apr-2026 11:25:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Sanitize.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Sanitize.php on line 34
+[18-Apr-2026 11:25:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Parser.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Parser.php on line 19
+[04-Jun-2026 02:05:08 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Parser.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Parser.php on line 19
+[04-Jun-2026 02:05:08 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Sanitize.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Sanitize.php on line 34
+[04-Jun-2026 02:05:08 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Source.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Source.php on line 17
+[04-Jun-2026 02:05:08 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\HTTP\Response" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/File.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/File.php on line 21
+[04-Jun-2026 02:05:08 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Locator.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Locator.php on line 26
+[04-Jun-2026 02:05:08 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\RegistryAware" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Item.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Item.php on line 17

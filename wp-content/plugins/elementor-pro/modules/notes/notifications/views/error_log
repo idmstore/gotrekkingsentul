@@ -1,0 +1,8 @@
+[19-Apr-2026 09:50:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function is_rtl() in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/notes/notifications/views/email.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/notes/notifications/views/email.php on line 13
+[09-May-2026 08:23:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function is_rtl() in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/notes/notifications/views/email.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/notes/notifications/views/email.php on line 13

@@ -1,0 +1,16 @@
+[31-Jul-2025 02:32:43 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function get_locale() in /home/gotrekkingsentul/public_html/wp-admin/includes/admin.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-admin/includes/admin.php on line 16
+[18-Apr-2026 21:51:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function get_locale() in /home/gotrekkingsentul/public_html/wp-admin/includes/admin.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-admin/includes/admin.php on line 16
+[23-May-2026 08:30:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function get_locale() in /home/gotrekkingsentul/public_html/wp-admin/includes/admin.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-admin/includes/admin.php on line 16
+[03-Jun-2026 14:38:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function get_locale() in /home/gotrekkingsentul/public_html/wp-admin/includes/admin.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-admin/includes/admin.php on line 16

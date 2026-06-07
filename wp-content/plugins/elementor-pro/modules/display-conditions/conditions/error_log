@@ -1,0 +1,32 @@
+[19-Apr-2026 09:09:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ElementorPro\Modules\DisplayConditions\Conditions\Base\Title_Condition_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/conditions/page-title-condition.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/conditions/page-title-condition.php on line 7
+[19-Apr-2026 09:26:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ElementorPro\Modules\DisplayConditions\Conditions\Base\Condition_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/conditions/post-number-of-comments-condition.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/conditions/post-number-of-comments-condition.php on line 10
+[19-Apr-2026 11:37:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ElementorPro\Modules\DisplayConditions\Conditions\Base\Title_Condition_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/conditions/post-title-condition.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/conditions/post-title-condition.php on line 6
+[19-Apr-2026 11:43:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ElementorPro\Modules\DisplayConditions\Conditions\Page_Author_Condition" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/conditions/post-author-condition.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/conditions/post-author-condition.php on line 4
+[09-May-2026 07:40:43 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ElementorPro\Modules\DisplayConditions\Conditions\Base\Title_Condition_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/conditions/page-title-condition.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/conditions/page-title-condition.php on line 7
+[09-May-2026 07:57:41 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ElementorPro\Modules\DisplayConditions\Conditions\Base\Condition_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/conditions/post-number-of-comments-condition.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/conditions/post-number-of-comments-condition.php on line 10
+[09-May-2026 10:32:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ElementorPro\Modules\DisplayConditions\Conditions\Base\Title_Condition_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/conditions/post-title-condition.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/conditions/post-title-condition.php on line 6
+[09-May-2026 10:41:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ElementorPro\Modules\DisplayConditions\Conditions\Page_Author_Condition" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/conditions/post-author-condition.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/conditions/post-author-condition.php on line 4

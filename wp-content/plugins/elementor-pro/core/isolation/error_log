@@ -1,0 +1,8 @@
+[19-Apr-2026 09:46:30 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorPro\Core\Isolation\Wordpress_Adapter_Interface" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/core/isolation/wordpress-adapter.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/core/isolation/wordpress-adapter.php on line 5
+[09-May-2026 08:20:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorPro\Core\Isolation\Wordpress_Adapter_Interface" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/core/isolation/wordpress-adapter.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/core/isolation/wordpress-adapter.php on line 5

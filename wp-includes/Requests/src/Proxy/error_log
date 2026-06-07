@@ -1,0 +1,12 @@
+[18-Apr-2026 11:23:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Proxy" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Proxy/Http.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Proxy/Http.php on line 24
+[18-Apr-2026 11:23:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Proxy" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Proxy/Http.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Proxy/Http.php on line 24
+[04-Jun-2026 02:04:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Proxy" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Proxy/Http.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Proxy/Http.php on line 24

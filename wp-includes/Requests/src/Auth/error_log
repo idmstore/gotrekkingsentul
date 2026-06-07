@@ -1,0 +1,12 @@
+[18-Apr-2026 11:23:15 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Auth" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[18-Apr-2026 11:23:43 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Auth" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23
+[04-Jun-2026 02:04:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\Auth" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Auth/Basic.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Auth/Basic.php on line 23

@@ -1,0 +1,16 @@
+[19-Apr-2026 09:59:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ElementorProDeps\Invoker\Exception\InvocationException" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/Exception/NotEnoughParametersException.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/Exception/NotEnoughParametersException.php on line 9
+[19-Apr-2026 10:04:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ElementorProDeps\Invoker\Exception\InvocationException" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/Exception/NotCallableException.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/Exception/NotCallableException.php on line 9
+[09-May-2026 08:47:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ElementorProDeps\Invoker\Exception\InvocationException" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/Exception/NotEnoughParametersException.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/Exception/NotEnoughParametersException.php on line 9
+[09-May-2026 08:52:06 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ElementorProDeps\Invoker\Exception\InvocationException" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/Exception/NotCallableException.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/invoker/src/Exception/NotCallableException.php on line 9

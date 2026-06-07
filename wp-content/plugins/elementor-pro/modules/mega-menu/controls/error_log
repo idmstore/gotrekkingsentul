@@ -1,0 +1,8 @@
+[19-Apr-2026 09:45:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Control_Hover_Animation" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/mega-menu/controls/control-menu-dropdown-animation.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/mega-menu/controls/control-menu-dropdown-animation.php on line 6
+[09-May-2026 08:19:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Control_Hover_Animation" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/mega-menu/controls/control-menu-dropdown-animation.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/mega-menu/controls/control-menu-dropdown-animation.php on line 6

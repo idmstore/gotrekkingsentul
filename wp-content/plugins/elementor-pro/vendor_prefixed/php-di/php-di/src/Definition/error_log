@@ -1,0 +1,44 @@
+[01-Mar-2026 10:55:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\DI\Definition\Definition" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/php-di/src/Definition/ExtendsPreviousDefinition.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/php-di/src/Definition/ExtendsPreviousDefinition.php on line 11
+[02-Mar-2026 02:51:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\DI\Definition\Definition" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/php-di/src/Definition/StringDefinition.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/php-di/src/Definition/StringDefinition.php on line 15
+[04-Mar-2026 22:53:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\DI\Definition\Definition" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/php-di/src/Definition/FactoryDefinition.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/php-di/src/Definition/FactoryDefinition.php on line 11
+[05-Apr-2026 17:23:38 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\DI\Definition\Definition" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/php-di/src/Definition/EnvironmentVariableDefinition.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/php-di/src/Definition/EnvironmentVariableDefinition.php on line 12
+[19-Apr-2026 09:46:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\DI\Definition\Definition" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/php-di/src/Definition/ArrayDefinition.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/php-di/src/Definition/ArrayDefinition.php on line 12
+[21-Apr-2026 20:21:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\DI\Definition\Definition" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/php-di/src/Definition/ValueDefinition.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/php-di/src/Definition/ValueDefinition.php on line 12
+[21-Apr-2026 22:26:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ElementorProDeps\DI\Definition\ArrayDefinition" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/php-di/src/Definition/ArrayDefinitionExtension.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/php-di/src/Definition/ArrayDefinitionExtension.php on line 13
+[20-May-2026 10:00:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\DI\Definition\Definition" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/php-di/src/Definition/Reference.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/php-di/src/Definition/Reference.php on line 12
+[25-May-2026 02:25:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\DI\Definition\Definition" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/php-di/src/Definition/ObjectDefinition.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/php-di/src/Definition/ObjectDefinition.php on line 16
+[27-May-2026 01:10:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\DI\Definition\Definition" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/php-di/src/Definition/ValueDefinition.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/php-di/src/Definition/ValueDefinition.php on line 12
+[27-May-2026 03:21:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ElementorProDeps\DI\Definition\ArrayDefinition" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/php-di/src/Definition/ArrayDefinitionExtension.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/php-di/src/Definition/ArrayDefinitionExtension.php on line 13

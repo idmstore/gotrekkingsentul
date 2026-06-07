@@ -1,0 +1,16 @@
+[19-Apr-2026 11:40:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorPro\Modules\DisplayConditions\Classes\DynamicTags\Data_Provider" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/classes/dynamic-tags/custom-fields-data-provider.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/classes/dynamic-tags/custom-fields-data-provider.php on line 7
+[19-Apr-2026 11:42:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorPro\Modules\DisplayConditions\Classes\DynamicTags\Data_Provider" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/classes/dynamic-tags/dynamic-tags-data-provider.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/classes/dynamic-tags/dynamic-tags-data-provider.php on line 6
+[09-May-2026 10:38:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorPro\Modules\DisplayConditions\Classes\DynamicTags\Data_Provider" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/classes/dynamic-tags/custom-fields-data-provider.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/classes/dynamic-tags/custom-fields-data-provider.php on line 7
+[09-May-2026 10:40:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorPro\Modules\DisplayConditions\Classes\DynamicTags\Data_Provider" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/classes/dynamic-tags/dynamic-tags-data-provider.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/classes/dynamic-tags/dynamic-tags-data-provider.php on line 6

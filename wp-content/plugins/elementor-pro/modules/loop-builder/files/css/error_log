@@ -1,0 +1,8 @@
+[19-Apr-2026 12:34:43 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Core\DynamicTags\Dynamic_CSS" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/loop-builder/files/css/loop-dynamic-css.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/loop-builder/files/css/loop-dynamic-css.php on line 7
+[09-May-2026 11:33:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Core\DynamicTags\Dynamic_CSS" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/loop-builder/files/css/loop-dynamic-css.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/loop-builder/files/css/loop-dynamic-css.php on line 7

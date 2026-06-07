@@ -1,0 +1,8 @@
+[19-Apr-2026 08:09:42 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Modules\System_Info\Reporters\Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/core/experiments/experiments-reporter.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/core/experiments/experiments-reporter.php on line 13
+[09-May-2026 07:17:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Modules\System_Info\Reporters\Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/core/experiments/experiments-reporter.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/core/experiments/experiments-reporter.php on line 13

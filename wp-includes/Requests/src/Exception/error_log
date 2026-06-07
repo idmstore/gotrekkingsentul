@@ -1,0 +1,36 @@
+[18-Apr-2026 11:23:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WpOrg\Requests\Exception" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Exception/Http.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Exception/Http.php on line 18
+[18-Apr-2026 11:23:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WpOrg\Requests\Exception" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Exception/Transport.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Exception/Transport.php on line 17
+[18-Apr-2026 11:23:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WpOrg\Requests\Exception" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Exception/ArgumentCount.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Exception/ArgumentCount.php on line 20
+[18-Apr-2026 11:23:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WpOrg\Requests\Exception" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Exception/Http.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Exception/Http.php on line 18
+[18-Apr-2026 11:23:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WpOrg\Requests\Exception" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Exception/Transport.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Exception/Transport.php on line 17
+[18-Apr-2026 11:23:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WpOrg\Requests\Exception" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Exception/ArgumentCount.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Exception/ArgumentCount.php on line 20
+[04-Jun-2026 02:04:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WpOrg\Requests\Exception" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Exception/Transport.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Exception/Transport.php on line 17
+[04-Jun-2026 02:04:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WpOrg\Requests\Exception" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Exception/Http.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Exception/Http.php on line 18
+[04-Jun-2026 02:04:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WpOrg\Requests\Exception" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Exception/ArgumentCount.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Exception/ArgumentCount.php on line 20

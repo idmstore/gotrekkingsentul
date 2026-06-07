@@ -1,0 +1,8 @@
+[18-Apr-2026 11:25:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "SimplePie\SimplePie" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/library/SimplePie.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/library/SimplePie.php on line 26
+[04-Jun-2026 02:05:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "SimplePie\SimplePie" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/library/SimplePie.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/library/SimplePie.php on line 26

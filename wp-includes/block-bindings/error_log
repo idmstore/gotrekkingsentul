@@ -1,0 +1,32 @@
+[18-Apr-2026 11:25:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/gotrekkingsentul/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/block-bindings/term-data.php on line 119
+[18-Apr-2026 11:25:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/gotrekkingsentul/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/block-bindings/post-data.php on line 98
+[18-Apr-2026 11:25:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/gotrekkingsentul/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[18-Apr-2026 11:25:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/gotrekkingsentul/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[04-Jun-2026 02:04:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/gotrekkingsentul/public_html/wp-includes/block-bindings/term-data.php:119
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/block-bindings/term-data.php on line 119
+[04-Jun-2026 02:04:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/gotrekkingsentul/public_html/wp-includes/block-bindings/pattern-overrides.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/block-bindings/pattern-overrides.php on line 47
+[04-Jun-2026 02:04:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/gotrekkingsentul/public_html/wp-includes/block-bindings/post-meta.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/block-bindings/post-meta.php on line 70
+[04-Jun-2026 02:04:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/gotrekkingsentul/public_html/wp-includes/block-bindings/post-data.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/block-bindings/post-data.php on line 98

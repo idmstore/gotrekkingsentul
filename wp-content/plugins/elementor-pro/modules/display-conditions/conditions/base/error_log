@@ -1,0 +1,8 @@
+[19-Apr-2026 08:55:11 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ElementorPro\Modules\DisplayConditions\Conditions\Base\Condition_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/conditions/base/title-condition-base.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/conditions/base/title-condition-base.php on line 10
+[09-May-2026 07:27:08 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ElementorPro\Modules\DisplayConditions\Conditions\Base\Condition_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/conditions/base/title-condition-base.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/display-conditions/conditions/base/title-condition-base.php on line 10

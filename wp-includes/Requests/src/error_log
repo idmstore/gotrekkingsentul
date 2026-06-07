@@ -1,0 +1,12 @@
+[18-Apr-2026 11:23:11 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\HookManager" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Hooks.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Hooks.php on line 19
+[18-Apr-2026 11:23:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\HookManager" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Hooks.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Hooks.php on line 19
+[04-Jun-2026 02:04:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "WpOrg\Requests\HookManager" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Hooks.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Hooks.php on line 19

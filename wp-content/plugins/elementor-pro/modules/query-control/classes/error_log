@@ -1,0 +1,8 @@
+[19-Apr-2026 09:52:43 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ElementorPro\Modules\QueryControl\Classes\Elementor_Post_Query" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/query-control/classes/elementor-related-query.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/query-control/classes/elementor-related-query.php on line 7
+[09-May-2026 08:36:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "ElementorPro\Modules\QueryControl\Classes\Elementor_Post_Query" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/query-control/classes/elementor-related-query.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/modules/query-control/classes/elementor-related-query.php on line 7

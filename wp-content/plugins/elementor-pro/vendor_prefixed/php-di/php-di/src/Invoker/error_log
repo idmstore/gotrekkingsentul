@@ -1,0 +1,4 @@
+[11-May-2026 18:11:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "ElementorProDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/php-di/src/Invoker/FactoryParameterResolver.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/vendor_prefixed/php-di/php-di/src/Invoker/FactoryParameterResolver.php on line 19

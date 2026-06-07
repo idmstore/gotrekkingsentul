@@ -1,0 +1,8 @@
+[18-Apr-2026 11:25:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/gotrekkingsentul/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18
+[04-Jun-2026 02:05:06 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WP_HTML_Tag_Processor" not found in /home/gotrekkingsentul/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php on line 18

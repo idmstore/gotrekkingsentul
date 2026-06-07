@@ -1,0 +1,8 @@
+[19-Apr-2026 08:20:12 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Undefined constant "Elementor\Core\Utils\ABSPATH" in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/core/utils/plugins-manager.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/core/utils/plugins-manager.php on line 5
+[09-May-2026 07:20:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Undefined constant "Elementor\Core\Utils\ABSPATH" in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/core/utils/plugins-manager.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/core/utils/plugins-manager.php on line 5

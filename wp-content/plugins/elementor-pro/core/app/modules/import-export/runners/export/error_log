@@ -1,0 +1,8 @@
+[19-Apr-2026 09:50:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\App\Modules\ImportExport\Runners\Export\Export_Runner_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/core/app/modules/import-export/runners/export/templates.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/core/app/modules/import-export/runners/export/templates.php on line 10
+[09-May-2026 08:36:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\App\Modules\ImportExport\Runners\Export\Export_Runner_Base" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/core/app/modules/import-export/runners/export/templates.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor-pro/core/app/modules/import-export/runners/export/templates.php on line 10

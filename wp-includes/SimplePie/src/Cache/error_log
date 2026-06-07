@@ -1,0 +1,72 @@
+[18-Apr-2026 11:25:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/File.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/File.php on line 15
+[18-Apr-2026 11:25:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\NameFilter" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/CallableNameFilter.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/CallableNameFilter.php on line 13
+[18-Apr-2026 11:25:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/DB.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/DB.php on line 17
+[18-Apr-2026 11:25:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/Memcache.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/Memcache.php on line 24
+[18-Apr-2026 11:25:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "SimplePie\Cache\DB" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/MySQL.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/MySQL.php on line 21
+[18-Apr-2026 11:25:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/Redis.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/Redis.php on line 25
+[18-Apr-2026 11:25:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\DataCache" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/BaseDataCache.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/BaseDataCache.php on line 17
+[18-Apr-2026 11:25:17 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/Memcached.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/Memcached.php on line 25
+[18-Apr-2026 11:25:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\DataCache" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/Psr16.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/Psr16.php on line 19
+[04-Jun-2026 02:05:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\DataCache" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/BaseDataCache.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/BaseDataCache.php on line 17
+[04-Jun-2026 02:05:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/Memcached.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/Memcached.php on line 25
+[04-Jun-2026 02:05:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/Memcache.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/Memcache.php on line 24
+[04-Jun-2026 02:05:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\DataCache" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/Psr16.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/Psr16.php on line 19
+[04-Jun-2026 02:05:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\NameFilter" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/CallableNameFilter.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/CallableNameFilter.php on line 13
+[04-Jun-2026 02:05:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/DB.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/DB.php on line 17
+[04-Jun-2026 02:05:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/File.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/File.php on line 15
+[04-Jun-2026 02:05:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "SimplePie\Cache\DB" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/MySQL.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/MySQL.php on line 21
+[04-Jun-2026 02:05:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Interface "SimplePie\Cache\Base" not found in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/Redis.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/SimplePie/src/Cache/Redis.php on line 25

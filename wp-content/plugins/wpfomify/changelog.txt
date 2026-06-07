@@ -1,0 +1,104 @@
+== 2.0.1.4 ==
+Release date: May 23, 2019
+* Enhancement: Added logic to discard "ago" text after time value by entering hyphen "-" in "ago" translation field in setting
+* Enhancement: Freemius - Added new plan field and added preview for it
+* Fix: Gravity Forms - Display label for checkbox and radio fields instead of their value
+* Fix: Freemius - PHP warning
+* Fix: Custom Form - PHP class conflict with Ultimate Recipe plugin
+* Fix: Core - CSV import fields were showing for other types
+* Fix: Core - Floating button overlapping issue on preview panel
+
+== 2.0.1.3 ==
+Release date: April 1, 2019
+* Fix: Location rules were not working properly for URL based targets
+
+== 2.0.1.2 ==
+Release date: March 29, 2019
+* Enhancement: EDD - Added logic to fetch location by customer's IP address
+* Enhancement: Freemius - Added logic to fetch location by customer's IP address
+* Fix: Freemius - Show notifications for all products if none of them is selected
+* Fix: Prevented multiple trigger of notification due to window load event fired by other scripts improperly
+
+== 2.0.1.1 ==
+Release date: March 22, 2019
+* Enhancement: Custom Form URL - Added link field
+* Fix: WooCommerce - Custom URL field was showing in other conversation source
+* Fix: Freemius - Removed draft/in_active products from the list
+* Fix: Analytics - Random count was not working
+* Fix: Core - loader icon was showing all time
+* Development: Freemius - Added hook 'ibx_wpfomo_freemius_get_purchases_conversions' to filter conversion data
+
+== 2.0.1 ==
+Release date: March 13, 2019
+* New: Added Custom Form URL feature
+* New: Added CSV import feature for custom conversions
+* New: Added Freemius conversion feature
+* New: Added WooCommerce Reviews feature
+* New: Added Page Analytics feature
+* New: Added Conversion Analytics feature
+* Enhancement: WooCommerce conversion - Added option to select multiple products
+* Enhancement: Real-time preview
+* Enhancement: Updated preview interface
+
+== 2.0 ==
+Release date: November 22, 2018
+* New: Revamped UI (introducing 4 easy steps to build a template)
+* Enhancement: No need to install separate add-on for WooCommerce, EDD, Give, Gravity Forms, LearnDash, and LifterLMS
+* Enhancement: Auto select conversion source based on installed plugin
+* Enhancement: Added 2 notification styles
+* Enhancement: Added an option to show conversion from only given days
+* Enhancement: Added an option to translate "Someone" and "ago" text in settings
+* Enhancement: Added an option to exclude some user emails to hide identity in settings
+* Enhancement: Improved nofication template field
+* Enhancement: One-click to add variables in notification template
+* Enhancement: Added default settings for timing, behaviour, and design
+* Enhancement: Added font size options for notification first row and second row
+* Enhancement: Added separate meta box for Tracking fields
+* Enhancement: Template variables now support parameters
+* Enhancement: Added sub-fields support in Gravity Forms notification
+* Fix: Visibility targeting rules were not working properly
+* Fix: Timing issue with notification on page reload
+* Fix: Empty notification issue
+* Fix: LifterLMS - incorrect time issue
+
+== 1.2.1 ==
+Release date: April 11, 2018
+* Fix: Notification large image size issue in IE
+* Fix: Notifications were being displayed even clicking on the close button
+
+== 1.2 ==
+Release date: February 14, 2018
+* New: Gravity Forms add-on
+* Enhancement: Added filter attribute support in notification template merge tags
+* Enhancement: Added cache duration option in settings for add-ons
+* Fix: Notification sequence issue
+* Fix: Notifications were not appearing when there are only 1 or 2 notifications with loop is off
+* Fix: Time was not showing in notification preview box in admin
+* Fix: WPfomify post type was appearing in nav menus
+* Development: Introduced a base class for third party add-on
+* Development: Added hook ibx_wpfomo_save_post, will trigger on post update
+* Development: Improved notification template merge tag logic, it will now support custom tags
+
+== 1.1.1 ==
+Release date: November 28, 2017
+* Enhancement: Changed Fomo Bar to Notification Bar
+* Enhancement: Added top and bottom position option for Notification Bar
+* Enhancement: Added bottom left and right position option for Floating Button
+* Fix: Notification sequence was showing last notification instead of next on each page load
+
+== 1.1 ==
+Release date: September 27, 2017
+* New: Added API logic
+* New: A separate admin page for add-ons quick view and installation
+* Enhancement: Updated fomo bar style and added call-to-action button options
+* Fix: Floating Button was not showing close icon when popup is set to always visible
+* Fix: Floating Button popup size in responsive mode
+* Fix: Hide on Mobile, Hide on Desktop options were not working for Floating Button
+* Fix: Shadow style for fomo bar
+* Fix: Shadow style for notification preview
+* Fix: Notification image was not rendering properly in Safari
+
+== 1.0.1 ==
+Release date: September 12, 2017
+* Fix: Height issue of notifications
+* Fix: Height issue of floating button popup content

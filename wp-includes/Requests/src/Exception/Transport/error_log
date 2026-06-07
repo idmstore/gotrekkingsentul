@@ -1,0 +1,12 @@
+[18-Apr-2026 11:23:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WpOrg\Requests\Exception\Transport" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[18-Apr-2026 11:23:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WpOrg\Requests\Exception\Transport" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17
+[04-Jun-2026 02:04:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "WpOrg\Requests\Exception\Transport" not found in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/Requests/src/Exception/Transport/Curl.php on line 17

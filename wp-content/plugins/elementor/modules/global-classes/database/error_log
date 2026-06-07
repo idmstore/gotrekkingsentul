@@ -1,0 +1,8 @@
+[19-Apr-2026 08:02:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Core\Database\Base_Database_Updater" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/modules/global-classes/database/global-classes-database-updater.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/modules/global-classes/database/global-classes-database-updater.php on line 8
+[09-May-2026 07:03:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Elementor\Core\Database\Base_Database_Updater" not found in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/modules/global-classes/database/global-classes-database-updater.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-content/plugins/elementor/modules/global-classes/database/global-classes-database-updater.php on line 8

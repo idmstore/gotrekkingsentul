@@ -1,0 +1,56 @@
+[28-Jan-2024 08:04:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Undefined constant "ABSPATH" in /home/gotrekkingsentul/public_html/wp-includes/blocks/index.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/blocks/index.php on line 8
+[12-Feb-2024 23:39:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Undefined constant "ABSPATH" in /home/gotrekkingsentul/public_html/wp-includes/blocks/index.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/blocks/index.php on line 8
+[15-Feb-2024 21:49:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Undefined constant "ABSPATH" in /home/gotrekkingsentul/public_html/wp-includes/blocks/index.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/blocks/index.php on line 8
+[07-Oct-2024 00:44:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Undefined constant "ABSPATH" in /home/gotrekkingsentul/public_html/wp-includes/blocks/index.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/blocks/index.php on line 8
+[07-Oct-2024 18:21:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Undefined constant "ABSPATH" in /home/gotrekkingsentul/public_html/wp-includes/blocks/index.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/blocks/index.php on line 8
+[16-Oct-2024 11:17:34 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Undefined constant "ABSPATH" in /home/gotrekkingsentul/public_html/wp-includes/blocks/index.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/blocks/index.php on line 8
+[18-Oct-2024 04:39:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Undefined constant "ABSPATH" in /home/gotrekkingsentul/public_html/wp-includes/blocks/index.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/blocks/index.php on line 8
+[18-Oct-2024 22:26:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Undefined constant "ABSPATH" in /home/gotrekkingsentul/public_html/wp-includes/blocks/index.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/blocks/index.php on line 8
+[19-Oct-2024 01:41:31 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Undefined constant "ABSPATH" in /home/gotrekkingsentul/public_html/wp-includes/blocks/index.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/blocks/index.php on line 8
+[22-Oct-2024 08:13:30 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Undefined constant "ABSPATH" in /home/gotrekkingsentul/public_html/wp-includes/blocks/index.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/blocks/index.php on line 8
+[15-Nov-2024 12:31:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Undefined constant "ABSPATH" in /home/gotrekkingsentul/public_html/wp-includes/blocks/index.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/blocks/index.php on line 8
+[09-Apr-2026 00:11:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/gotrekkingsentul/public_html/wp-includes/blocks/latest-posts.php:240
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/blocks/latest-posts.php on line 240
+[09-Apr-2026 00:11:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/gotrekkingsentul/public_html/wp-includes/blocks/rss.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/blocks/rss.php on line 145
+[09-Apr-2026 00:11:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/gotrekkingsentul/public_html/wp-includes/blocks/search.php:213
+Stack trace:
+#0 {main}
+  thrown in /home/gotrekkingsentul/public_html/wp-includes/blocks/search.php on line 213
